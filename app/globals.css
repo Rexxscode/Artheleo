@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  --bg: #040712;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(circle at 15% 5%, #1f3f61 0%, transparent 35%),
+    radial-gradient(circle at 90% 90%, #3e234f 0%, transparent 28%),
+    linear-gradient(180deg, #081225 0%, var(--bg) 70%);
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+  overflow: hidden;
+}
+
+.app-shell {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.game-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+
+.game-root {
+  width: 100%;
+  height: 100%;
+}
